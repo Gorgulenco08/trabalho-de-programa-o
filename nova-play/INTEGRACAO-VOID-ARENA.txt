@@ -1,0 +1,9 @@
+NOVA PLAY — jogos independentes
+
+Estrutura: play.html é a coleção; games/memory.html, games/quick-quiz.html e games/number-rush.html são páginas autónomas.
+
+VOID ARENA: a coleção abre diretamente ./NOVA-Game-4-Niveis.html (sem iframe). Mantém esse ficheiro dentro da pasta nova-play, ao mesmo nível de play.html.
+
+Para que o VOID ARENA também tenha um botão de regresso à coleção, o seu HTML original precisa de ter um link para ./play.html. O código original não foi alterado nesta entrega para preservar a lógica do jogo.
+
+Os três jogos criados usam o mesmo tema NOVA PLAY e a mesma chave local de estatísticas. As estatísticas locais não estão ligadas ao XP global/Supabase da NOVA.

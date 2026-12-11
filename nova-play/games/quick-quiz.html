@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-PT" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090f20">
+  <meta name="description" content="Quick Quiz — NOVA PLAY.">
+  <title>Quick Quiz — NOVA PLAY</title>
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem('nova-theme') === 'light' ? 'light' : 'dark'; } catch (_) {}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../play.css">
+  <style>
+    .play-shell{min-height:100vh} .standalone-head{margin:32px 0 18px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+    .standalone-head .back-button{display:inline-flex;align-items:center;gap:8px;text-decoration:none;border:1px solid var(--line);border-radius:9px;padding:11px 14px;background:var(--surface2)}
+    .standalone-main{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,4vw,32px);margin-bottom:55px;min-height:460px;box-shadow:var(--shadow)}
+    .standalone-main .game-title{margin-top:5px}
+    .standalone-hidden{display:none!important}
+    .standalone-tag{font-size:9px;font-weight:800;letter-spacing:1.5px;color:var(--purple);background:rgba(155,123,255,.1);border:1px solid rgba(155,123,255,.18);padding:7px 10px;border-radius:6px}
+    @media(max-width:600px){.standalone-main{padding:16px}}
+  </style>
+</head>
+<body data-game="quiz">
+  <div class="play-shell">
+    <header class="topbar">
+      <a class="brand" href="../play.html" aria-label="Voltar à NOVA PLAY"><span class="brand-star">✦</span>NOVA<span class="brand-divider">/</span><span class="brand-play">PLAY</span></a>
+      <div class="top-actions"><span class="local-label"><span class="status-dot"></span> ARCADE</span><button class="icon-button" id="themeToggle" type="button" aria-label="Alternar tema" title="Alternar tema">◐</button></div>
+    </header>
+    <div class="standalone-head"><a class="back-button" href="../play.html">← VOLTAR À COLEÇÃO</a><span class="standalone-tag">CONHECIMENTO</span></div>
+    <main class="standalone-main">
+      <section id="playHome" class="standalone-hidden"></section><section id="games" class="standalone-hidden"></section>
+      <div class="standalone-hidden stats-grid"><span id="totalPoints">0</span><span id="totalGames">0</span><span id="bestScore">—</span></div>
+      <section class="game-view" id="gameView"><div class="game-view-head"><button class="back-button" id="backHome" type="button">← VOLTAR À COLEÇÃO</button><span class="game-tag" id="activeGameTag">CONHECIMENTO</span></div><div id="gameMount"></div></section>
+    </main>
+    <footer><span>✦ NOVA PLAY</span><span>ORGANIZE YOUR LIFE. LEVEL UP YOUR FUTURE.</span></footer>
+  </div>
+  <script src="./game.js"></script>
+</body>
+</html>

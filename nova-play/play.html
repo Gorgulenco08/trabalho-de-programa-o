@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-PT" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090f20">
+  <meta name="description" content="NOVA PLAY — jogos rápidos para treinar a memória, os conhecimentos e o raciocínio.">
+  <title>NOVA PLAY — NOVA</title>
+  <script>
+    try {
+      document.documentElement.dataset.theme =
+        localStorage.getItem('nova-theme') === 'light' ? 'light' : 'dark';
+    } catch (_) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./play.css">
+</head>
+<body>
+  <div class="play-shell">
+    <header class="topbar">
+      <a class="brand" href="../index.html" aria-label="Voltar à NOVA"><span class="brand-star">✦</span>NOVA<span class="brand-divider">/</span><span class="brand-play">PLAY</span></a>
+      <div class="top-actions">
+        <span class="local-label"><span class="status-dot"></span> ARCADE</span>
+        <button class="icon-button" id="themeToggle" type="button" aria-label="Alternar tema" title="Alternar tema">◐</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="playHome">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> NOVA · ZONA DE JOGO</p>
+          <h1>Aprende.<br><span>Joga. Evolui.</span></h1>
+          <p class="hero-text">Pequenos desafios. Grandes melhorias. Treina a memória, testa os teus conhecimentos e põe o raciocínio à prova.</p>
+          <a class="text-link" href="#games">EXPLORAR JOGOS <span>↓</span></a>
+        </div>
+        <div class="hero-orbit" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="orbit-core"><span>✦</span><small>PLAY</small></div>
+          <span class="orbit-node node-one">01</span><span class="orbit-node node-two">02</span><span class="orbit-node node-three">03</span>
+        </div>
+      </section>
+
+      <section class="stats-grid" aria-label="Estatísticas locais">
+        <article class="stat-card"><span class="stat-icon">✦</span><div><span class="stat-label">PONTOS PLAY</span><strong id="totalPoints">0</strong></div></article>
+        <article class="stat-card"><span class="stat-icon">▦</span><div><span class="stat-label">PARTIDAS</span><strong id="totalGames">0</strong></div></article>
+        <article class="stat-card"><span class="stat-icon">♛</span><div><span class="stat-label">MELHOR RESULTADO</span><strong id="bestScore">—</strong></div></article>
+      </section>
+
+      <section class="games-section" id="games">
+        <div class="section-heading">
+          <div><p class="eyebrow">ESCOLHE O TEU DESAFIO</p><h2>Game <span>Hub</span></h2></div>
+          <span class="section-count">04 JOGOS DISPONÍVEIS</span>
+        </div>
+        <div class="game-grid">
+          <article class="game-card memory-card">
+            <div class="game-art memory-art" aria-hidden="true"><span>✦</span><span>◈</span><span>✦</span><span>◉</span><span>◈</span><span>◉</span></div>
+            <div class="game-info"><div class="game-meta"><span class="game-tag">MEMÓRIA</span><span class="game-number">01 / 04</span></div><h3>Memory Challenge</h3><p>Encontra todos os pares com o menor número de tentativas possível.</p><div class="game-bottom"><span>⏱ 1–3 MIN</span><a class="play-button" href="./games/memory.html">JOGAR <span>↗</span></a></div></div>
+          </article>
+          <article class="game-card quiz-card">
+            <div class="game-art quiz-art" aria-hidden="true"><span>?</span><i>✦</i><b> A B C </b></div>
+            <div class="game-info"><div class="game-meta"><span class="game-tag">CONHECIMENTO</span><span class="game-number">02 / 04</span></div><h3>Quick Quiz</h3><p>Responde a perguntas de cultura geral, ciência, matemática e tecnologia.</p><div class="game-bottom"><span>⏱ 2–4 MIN</span><a class="play-button" href="./games/quick-quiz.html">JOGAR <span>↗</span></a></div></div>
+          </article>
+          <article class="game-card number-card">
+            <div class="game-art number-art" aria-hidden="true"><span>7</span><span>+</span><span>4</span><span>=</span><span>?</span></div>
+            <div class="game-info"><div class="game-meta"><span class="game-tag">RACIOCÍNIO</span><span class="game-number">03 / 04</span></div><h3>Number Rush</h3><p>Resolve o máximo de operações que conseguires antes do tempo terminar.</p><div class="game-bottom"><span>⏱ 30 SEG</span><a class="play-button" href="./games/number-rush.html">JOGAR <span>↗</span></a></div></div>
+          </article>
+          <article class="game-card void-card">
+            <div class="game-art void-art" aria-hidden="true"><span class="void-orbit"></span><span class="void-core">✦</span><span class="void-label">VOID<br>ARENA</span><span class="void-sector">4 SECTORS</span></div>
+            <div class="game-info"><div class="game-meta"><span class="game-tag">AÇÃO / SOBREVIVÊNCIA</span><span class="game-number">04 / 04</span></div><h3>VOID ARENA</h3><p>Sobrevive a quatro setores, derrota os bosses e evolui a tua nave com poderes únicos.</p><div class="game-bottom"><span>⏱ CAMPANHA</span><a class="play-button" href="./NOVA-Game-4-Niveis.html">JOGAR <span>↗</span></a></div></div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+    <footer><span>✦ NOVA PLAY</span><span>ORGANIZE YOUR LIFE. LEVEL UP YOUR FUTURE.</span></footer>
+  </div>
+  <script src="./play.js"></script>
+</body>
+</html>
